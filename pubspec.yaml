@@ -1,0 +1,78 @@
+name: getx_default
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.2 <4.0.0'
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  get: ^4.7.2
+  intl: ^0.20.2
+  get_storage: ^2.1.1
+  lottie: ^2.3.2
+  carousel_slider: ^5.0.0
+  fluttertoast: ^8.2.10
+  rating_summary: ^1.0.2+1
+  flutter_rating_bar: ^4.0.1
+  curved_navigation_bar: ^1.0.6
+  smooth_page_indicator: ^1.1.0
+  flutter_staggered_grid_view: ^0.7.0
+  rotated_corner_decoration: ^2.1.0+1
+  debit_credit_card_widget: ^1.0.2
+  share_plus: ^11.0.0
+  timelines_plus: ^1.0.6
+  bottom_navy_bar: ^6.1.0
+  flutter_iconly: ^1.0.2
+  change_app_package_name: ^1.5.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^5.0.0
+
+#flutter pub run flutter_launcher_icons:main
+flutter_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path_ios: "assets/icons/ios_app_icon.png"
+  image_path_ios_dark_transparent: "assets/icons/ios_app_icon_transparent.png"
+  image_path_android: "assets/icons/app_icon.jpg"
+  adaptive_icon_background: "#E72A2A"
+  adaptive_icon_foreground: "assets/icons/app_icon.jpg"
+  min_sdk_android: 24
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+  # To add assets to your application, add an assets section, like this:
+  fonts:
+      - family: GoogleSans
+        fonts:
+          - asset: assets/fonts/google_sans.ttf
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animation/
+
+
+
